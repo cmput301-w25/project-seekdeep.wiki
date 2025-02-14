@@ -26,6 +26,7 @@ Work in progress CRC Cards
 |Store a password for each user in Firebase|LoginScreen|
 |Store a unique ID for each User in Firebase||
 |Verify with LoginScreen to allow user to login||
+
 ### MoodDB
 |Repsonsibilities|Collaborators|
 |-|-|
@@ -42,4 +43,11 @@ Work in progress CRC Cards
 |Repsonsibilities|Collaborators|
 |-|-|
 |Provide the viewer with a "feed" of moods from followers|UserDB|
-|Connect with buttons to other views|
+|Connect with buttons to other views| CreateMoodScreen|
+
+### CreateMoodScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|Generate a new mood depending on user inputs|Mood|
+|Return to the home screen once completed or exited | HomeScreen|
+|Attatch new mood to user| User|
