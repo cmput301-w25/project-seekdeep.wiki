@@ -16,11 +16,6 @@
 
 <img width="2272" alt="image" src="https://github.com/user-attachments/assets/64925cf2-0673-4298-a54f-2c4cbbeac38f" />
 
-
-
 <img width="3184" alt="image" src="https://github.com/user-attachments/assets/a0566841-ae03-42f1-ad78-cb47907d6d6c" />
 
-
-
-![map storybaord interaction - Copy](https://github.com/user-attachments/assets/236db183-374b-4946-85ab-f58837d93bff)
-
+<img width="2842" alt="image" src="https://github.com/user-attachments/assets/613c891b-0bcc-46e6-b50c-12c421b4d334" />
