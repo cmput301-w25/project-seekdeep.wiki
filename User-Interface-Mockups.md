@@ -12,6 +12,12 @@
 
 <img width="1536" alt="SeekDeep- Twitter" src="https://github.com/user-attachments/assets/cba2018d-304e-4675-b08b-a90c65dc44f7" />
 
+<img width="3472" alt="image" src="https://github.com/user-attachments/assets/912af8fa-e7c5-4906-a287-ce1242fa8e3e" />
+
+<img width="2272" alt="image" src="https://github.com/user-attachments/assets/64925cf2-0673-4298-a54f-2c4cbbeac38f" />
+
+
+
 <img width="3184" alt="image" src="https://github.com/user-attachments/assets/a0566841-ae03-42f1-ad78-cb47907d6d6c" />
 
 
