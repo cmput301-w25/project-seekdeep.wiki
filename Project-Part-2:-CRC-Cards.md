@@ -14,17 +14,23 @@ Work in progress CRC Cards
 ### User
 |Repsonsibilities|Collaborators|
 |-|-|
-|Stores a unique username|
-|Stores a date created|
+|Stores a unique username|LoginScreen
+|Stores a date created|UserDB
 |Stores a list of followers|
 |Stores a list of folowees|
 
 ### UserDB
 |Repsonsibilities|Collaborators|
 |-|-|
-|Store unique user|-|
-|Store a password for each user|-|
-||-|
+|Store unique user|User|
+|Store a password for each user|LoginScreen|
+|Store a unique ID for each User||
+|Verify with LoginScreen to allow user to login||
+### MoodDB
+|Repsonsibilities|Collaborators|
+|-|-|
+|Store moods|Moods|
+|Filter moods|
 
 ### LoginScreen
 |Repsonsibilities|Collaborators|
