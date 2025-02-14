@@ -71,3 +71,10 @@
 |Display previous Moods|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to MoodDB to interact with moods| MoodDB|
+
+### ViewLocationScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|View the locations of mood events overlaid on a map|MoodDB|
+|Filter moods from MoodDB to user specification||
+|Return to the home screen once completed or exited||
