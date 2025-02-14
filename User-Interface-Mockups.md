@@ -9,8 +9,7 @@
 
 # Story Board Use Case Flows
 
-
-<img width="1536" alt="SeekDeep- Twitter" src="https://github.com/user-attachments/assets/cba2018d-304e-4675-b08b-a90c65dc44f7" />
+<img width="1392" alt="image" src="https://github.com/user-attachments/assets/29a4679d-5fa2-486d-9fc0-104b39d373b3" />
 
 <img width="3472" alt="image" src="https://github.com/user-attachments/assets/912af8fa-e7c5-4906-a287-ce1242fa8e3e" />
 
