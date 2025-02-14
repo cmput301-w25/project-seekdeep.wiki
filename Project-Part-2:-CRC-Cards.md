@@ -38,3 +38,9 @@ Work in progress CRC Cards
 |Pass username to database for validation|UserDB|
 |Pass password to database for validation|-|
 |Pass captcha result to database for validation|-|
+
+### HomeScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|Provide the viewer with a "feed" of moods from followers|UserDB|
+|Connect with buttons to other views|
