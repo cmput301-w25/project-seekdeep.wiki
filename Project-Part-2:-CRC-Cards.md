@@ -8,6 +8,7 @@
 |Stores an Image of less than 65536 bytes|
 |Stores a Posted Date|
 |Stores a list of followers|
+|Stores the user which owns this mood|
 
 ### MoodDB
 |Repsonsibilities|Collaborators|
