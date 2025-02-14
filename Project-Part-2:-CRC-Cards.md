@@ -70,8 +70,15 @@
 |Repsonsibilities|Collaborators|
 |-|-|
 |View the locations of mood events overlaid on a map|MoodDB|
+|Call for ViewLocationMoodFragment on a tapped mood|ViewLocationMoodFragment|
 |Filter moods from MoodDB to user specification|HomeScreen|
 |Return to the home screen once completed or exited||
+
+### ViewLocationMoodFragment
+|Repsonsibilities|Collaborators|
+|-|-|
+|View mood information as a popup|MoodDB|
+|Return to the LocationScreen once completed or exited|ViewLocationScreen|
 
 ### CreateMoodScreen
 |Repsonsibilities|Collaborators|
