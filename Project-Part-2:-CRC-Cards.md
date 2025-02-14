@@ -9,7 +9,6 @@
 |Stores a Posted Date|
 |Stores a list of followers|
 
-
 ### MoodDB
 |Repsonsibilities|Collaborators|
 |-|-|
@@ -65,3 +64,10 @@
 |Display Follow requests|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to UserDB to store new following relationships| UserDB|
+
+### ViewHistoryScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|Display previous Moods|User|
+|Return to the home screen once completed or exited | HomeScreen|
+|Communicate to MoodDB to interact with moods| MoodDB|
