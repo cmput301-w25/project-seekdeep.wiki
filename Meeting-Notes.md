@@ -59,8 +59,8 @@ Attendance: Everyone attended
   * Circle-select of 😄 😦 😨 😍 🤔 💀 🤣 🥱 etc
   * Screen space
 * **CRC Cards**
-  * Is screen too broad
-  * Is user too broad
+  * Is screen too broad?
+  * Is user too broad?
 * **Name/Logo**
   * SeekBlue
   * Little Blue Book
@@ -72,8 +72,43 @@ Attendance: Everyone attended
   * New page for suggestions
   * Page connection building
   * Finish up create mood
-* **Ask seth about:**
+* **Ask Seth about:**
   * Optional Trigger
   * Optional Social Situation
   * Are our mockups enough？
   * Are the crc cards enough？
+
+# February 13, 2025
+Attendance: Everyone attended
+* **Project part 2**
+  * Add descriptions to UI mockups
+  * Narrow the objects in CRC cards
+    * Put crc cards in markdown format on the wiki
+  * 20-30 panels is good
+  * Story points and requirements
+    * Story points don't need to add up
+      * For sprint planning prioritization
+      * Must have justification ready
+        * Nothing specific
+    * Don't be missing estimates
+  * Seperate todo and done columns based on user stories and subissues
+* Get questions in by 2 tomorrow cause Seth is going AWOL for a little
+* **Project part 3**
+  * 3 weeks from tomorrow
+    * 40% of coding/testing is done
+    * Assign people to user stories and requirements
+      * Note sizes assigned
+      * Due next Friday probably at 5pm
+        * Some progress should be made by this date.
+      * Create a branch using user issue
+        * Helps with organization
+      * Make Pull Request
+        * Name and description
+        * Assign yourself to it
+        * Give 1-2 people a pull request to review
+      * Turn on x number of reviews before merge
+    * Move stories through project board
+  * Maybe, just maybe get working on it, maybe
+* Social situation and trigger are separate from description
+* Just have a method to see what other users are doing
+  * Feed suggested
