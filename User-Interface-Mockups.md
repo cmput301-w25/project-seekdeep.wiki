@@ -1,8 +1,11 @@
+# UI Mockups with descriptions
 
-# Story Board Use Case Flows with descriptions ?
 
-(Logo is to be confirmed)
-<img width="1536" alt="sign in eng ver" src="https://github.com/user-attachments/assets/2a6bf829-fc03-4902-b519-06c70901de9a" />
+# Story Board Use Case Flows
+
+(Logo may change)
+<img width="1536" alt="signin en no desc" src="https://github.com/user-attachments/assets/0a0fafbf-34dc-4108-b47a-aaae7f9b04f0" />
+
 
 Insert create mood stuff
 
