@@ -1,5 +1,10 @@
 # UI Mockups with descriptions
 
+(Feel free to remove/ replace)
+
+<img width="1325" alt="signin en descript" src="https://github.com/user-attachments/assets/e0d33934-3fad-47b9-9e7a-606e7612201b" />
+
+
 
 # Story Board Use Case Flows
 
