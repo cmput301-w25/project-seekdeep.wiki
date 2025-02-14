@@ -11,6 +11,12 @@ Work in progress CRC Cards
 |Stores a Posted Date|
 |Stores a list of followers|
 
+
+### MoodDB
+|Repsonsibilities|Collaborators|
+|-|-|
+|Store moods in Firebase|Moods|
+
 ### User
 |Repsonsibilities|Collaborators|
 |-|-|
@@ -26,11 +32,6 @@ Work in progress CRC Cards
 |Store a password for each user in Firebase|LoginScreen|
 |Store a unique ID for each User in Firebase||
 |Verify with LoginScreen to allow user to login||
-
-### MoodDB
-|Repsonsibilities|Collaborators|
-|-|-|
-|Store moods in Firebase|Moods|
 
 ### LoginScreen
 |Repsonsibilities|Collaborators|
