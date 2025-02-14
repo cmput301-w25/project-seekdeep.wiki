@@ -43,3 +43,37 @@ Attendance: Everyone attended
 * **Code format**
   * No warcrimes
   * For marks
+
+# February 12, 2025
+Attendance: Everyone attended
+* **Sub issues should be given story points and risk level**
+  * Sum of subissue story points will be main issue story points
+  * Fibonacci Numbers for story points
+* **Current idea for milestones is do 1 2 3**
+  * Can't do much more without 1 2 3 done
+  * Ask seth tomorrow
+* Jachelle should ask her question again tomorrow 
+* **Mock ups**
+  * Export them
+  * Airbnb type popups
+  * Circle-select of 😄 😦 😨 😍 🤔 💀 🤣 🥱 etc
+  * Screen space
+* **CRC Cards**
+  * Is screen too broad
+  * Is user too broad
+* **Name/Logo**
+  * SeekBlue
+  * Little Blue Book
+    * Kinda like a diary/journal 📖
+  * BlueNote
+    * Xiaohongshu logo but blue and blue text
+      * SeekDeep bluenote combo
+* **Exporting mock ups for wiki**
+  * New page for suggestions
+  * Page connection building
+  * Finish up create mood
+* **Ask seth about:**
+  * Optional Trigger
+  * Optional Social Situation
+  * Are our mockups enough？
+  * Are the crc cards enough？
