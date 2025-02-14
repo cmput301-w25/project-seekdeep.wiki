@@ -76,5 +76,5 @@
 |Repsonsibilities|Collaborators|
 |-|-|
 |View the locations of mood events overlaid on a map|MoodDB|
-|Filter moods from MoodDB to user specification||
+|Filter moods from MoodDB to user specification|HomeScreen|
 |Return to the home screen once completed or exited||
