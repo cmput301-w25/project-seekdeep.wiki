@@ -35,9 +35,9 @@ Work in progress CRC Cards
 ### LoginScreen
 |Repsonsibilities|Collaborators|
 |-|-|
-|Pass username to database for validation|UserDB|
-|Pass password to database for validation|-|
-|Pass captcha result to database for validation|-|
+|Pass username to database for validation/sign up|UserDB|
+|Pass password to database for validation/sign up|HomeScreen|
+|Go to HomeScreen after successful login|
 
 ### HomeScreen
 |Repsonsibilities|Collaborators|
