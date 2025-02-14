@@ -15,4 +15,5 @@
 
 
 
-<img width="2842" alt="map storybaord interaction" src="https://github.com/user-attachments/assets/7ff259f4-fb33-4303-9e63-3d5a4bd24b40" />
+![map storybaord interaction - Copy](https://github.com/user-attachments/assets/236db183-374b-4946-85ab-f58837d93bff)
+
