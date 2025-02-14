@@ -1,5 +1,5 @@
 ### Mood
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Stores Emotional States|User|
 |Stores a Reason|
@@ -11,63 +11,71 @@
 |Stores the user which owns this mood|
 
 ### MoodDB
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Store moods in Firebase|Moods|
+|Retrieve moods|
+|Add moods|
+|Remove moods|
+|Edit moods|
 
 ### User
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Stores a unique username|LoginScreen
 |Stores a date created|UserDB
 |Stores a list of followers|
-|Stores a list of folowees|
+|Stores a list of followees|
 
 ### UserDB
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Store unique user in Firebase|User|
 |Store a password for each user in Firebase|LoginScreen|
 |Store a unique ID for each User in Firebase||
 |Verify with LoginScreen to allow user to login||
+|Retrieve users|
+|Add users|
+|Remove users|
+|Edit users|
 
 ### LoginScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Pass username to database for validation/sign up|UserDB|
 |Pass password to database for validation/sign up|HomeScreen|
 |Go to HomeScreen after successful login|
 
 ### HomeScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Provide the viewer with a "feed" of moods from followers|UserDB|
 |Connect with buttons to other views| CreateMoodScreen|
 ||ViewProfileScreen|
 
 ### ViewProfileScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Display profile information|User|
 |Return to the home screen once completed or exited | HomeScreen|
-|Attatch new mood to user| User|
+|Attach new mood to user| User|
 
 ### ViewFollowRequestsScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Display Follow requests|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to UserDB to store new following relationships| UserDB|
 
 ### ViewHistoryScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Display previous Moods|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to MoodDB to interact with moods| MoodDB|
 
 ### ViewLocationScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |View the locations of mood events overlaid on a map|MoodDB|
 |Call for ViewLocationMoodFragment on a tapped mood|ViewLocationMoodFragment|
@@ -75,13 +83,13 @@
 |Return to the home screen once completed or exited||
 
 ### ViewLocationMoodFragment
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |View mood information as a popup|MoodDB|
 |Return to the LocationScreen once completed or exited|ViewLocationScreen|
 
 ### CreateMoodScreen
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Generate a new mood depending on user inputs|Mood|
 |Go to CreateMoodScreenSelectedFragment|CreateMoodScreenSelectedFragment|
@@ -89,7 +97,7 @@
 |Attatch new mood to user| User|
 
 ### CreateMoodScreenSelectedFragment
-|Repsonsibilities|Collaborators|
+|Responsibilities|Collaborators|
 |-|-|
 |Allow user input for description of mood|MoodDB|
 |Write to MoodDB what the final result is|CreateMoodScreen|
