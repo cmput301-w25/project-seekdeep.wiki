@@ -44,10 +44,18 @@ Work in progress CRC Cards
 |-|-|
 |Provide the viewer with a "feed" of moods from followers|UserDB|
 |Connect with buttons to other views| CreateMoodScreen|
+||ViewProfileScreen|
 
 ### CreateMoodScreen
 |Repsonsibilities|Collaborators|
 |-|-|
 |Generate a new mood depending on user inputs|Mood|
+|Return to the home screen once completed or exited | HomeScreen|
+|Attatch new mood to user| User|
+
+### ViewProfileScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|Display profile information|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Attatch new mood to user| User|
