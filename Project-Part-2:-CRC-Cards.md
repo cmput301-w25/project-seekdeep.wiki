@@ -1,5 +1,3 @@
-Work in progress CRC Cards
-
 ### Mood
 |Repsonsibilities|Collaborators|
 |-|-|
@@ -60,3 +58,10 @@ Work in progress CRC Cards
 |Display profile information|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Attatch new mood to user| User|
+
+### ViewFollowRequestsScreen
+|Repsonsibilities|Collaborators|
+|-|-|
+|Display Follow requests|User|
+|Return to the home screen once completed or exited | HomeScreen|
+|Communicate to UserDB to store new following relationships| UserDB|
