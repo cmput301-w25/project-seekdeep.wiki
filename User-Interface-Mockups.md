@@ -1,6 +1,5 @@
 # UI Mockups with descriptions
 
-(Feel free to remove/ replace)
 
 <img width="3399" alt="SeekDeep- Twitter" src="https://github.com/user-attachments/assets/1942116c-066d-4e90-b557-9f62fa780284" />
 
