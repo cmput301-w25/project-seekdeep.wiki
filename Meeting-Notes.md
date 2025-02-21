@@ -112,3 +112,19 @@ Attendance: Everyone attended
 * Social situation and trigger are separate from description
 * Just have a method to see what other users are doing
   * Feed suggested
+
+# February 20, 2025
+Attendance: Everyone attended
+* User stories assigned to each member
+  * Some stories started today
+* Divisions
+  * Jachelle is on US 1.02 and 1.03
+  * Deryk is on US 1.01
+  * Saurabh is on US 3.01
+  * Nancy is on US 1.04 and 1.05
+  * Sarah is on 2.01 and 2.02
+  * Kevin is on 2.03 and 2.04
+  * Someone needs to make a main activity
+    * In progress by Kevin
+* Fragment VS Page
+  * Use both, mainly use pages
