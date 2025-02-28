@@ -1,7 +1,6 @@
 # Project Part 3
 * Deryk
-  * US 1.01.01
-  * #1
+  * [#1] US 1.01.01
 * Jachelle 
   * US 1.02.01
   * US 1.03.01
