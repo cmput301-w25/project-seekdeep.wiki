@@ -129,3 +129,53 @@ Attendance: Everyone attended
     * In progress by Kevin
 * Fragment VS Page
   * Use both, mainly use pages
+
+# February 27, 2025
+Attendance: Everyone attended
+* Project part 2 feedback
+  * Around grade recieved
+* **Project part 3**
+  * Make sure to have documentation
+  * Make UML diagram, needs to be included by next Friday
+  * All classes in java folder
+  * Missing cardinality is docked
+  * Missing relationships are docked
+  * Don't be wrong (ask Seth)
+  * Don't hand draw
+  * Github
+    * Tool Use
+    * Don't name branches after first name
+    * Use automatic branch name creation using issues
+      * Link to existing branch
+    * Make pull requests
+      * Title
+      * Description
+      * Actual assignees
+      * Actual reviewers
+      * Don't spend too much time
+      * Don't go back and forth on a PR too many times
+        * Only highlight major issues
+          * Major issues consist of "app crashing", or "invalidated data", just do unit tests
+          * No need to be too consistent on naming/calling conventions
+  * **Code for user stories**
+    * Make code roughly readable
+    * Javadocs
+      * Line at the top saying what the file does
+        * IN THE RUBRIC
+    * Model classes need javadocs
+      * Javadocs must be in the repo, so add them ASAP
+    * Helper methods should have light documentation
+  * **Unit tests**
+    * Tests for methods in classes
+      * Don't need to test getter/setters or non-logic code
+      * Exempli gratia, unique username in database
+        * Logic, helper methods
+          * UI validation
+          * UI tests need the correct path in the user story
+            * For all user stories, there exists a test which validates the user story works
+              * Ideally also have tests which do not validate
+              * Steal code from the lab
+                * Document code stolen
+  * Ask about what is correct/incorrect
+* **DUE NEXT FRIDAY**
+* Sprint plan
