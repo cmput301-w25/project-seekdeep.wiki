@@ -1,4 +1,4 @@
-# Sprint Planning for March 2 - 8, 2025
+# Sprint Planning for February 23 - March 1, 2025
 | Name | Requirement Goals | Complete/not complete and why | Worked on last week | Working on this week |
 | ---- | ---------- | --------------------- | ------------------- | -------------------- |
 | Deryk | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | Completed #65 <br> Did not complete #78, #80, and #115 due to multiple midterms and assignments | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) |
