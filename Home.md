@@ -5,3 +5,5 @@ Welcome to the project-seekdeep wiki!
 [CRC cards](https://github.com/cmput301-w25/project-seekdeep/wiki/Project-Part-2:-CRC-Cards)
 
 [User Interface Mock-ups](https://github.com/cmput301-w25/project-seekdeep/wiki/User-Interface-Mockups)
+
+[Sprint Planning](https://github.com/cmput301-w25/project-seekdeep/wiki/Sprint-Planning)
