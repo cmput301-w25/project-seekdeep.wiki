@@ -1,9 +1,9 @@
-# Sprint Planning for Project Part 3, February 27, 2025
-| Name | User Story | Not complete/complete | Reason |
-| ---- | ---------- | --------------------- | ------ |
-| Deryk | [#30](../issues/30) US 2.03.01 <br> [#18](../issues/18) US 1.06.01 | --------------------- | ------ |
-| Jachelle | [#2](../issues/2) US 1.02.01 <br> [#8](../issues/8) US 1.03.01 | --------------------- | ------ |
-| Nancy | [#12](../issues/12) US 1.04.01 <br> [#16](../issues/16) US 1.05.01 | --------------------- | ------ |
-| Sarah | [#28](../issues/28) 2.01.01 <br> [#29](../issues/29) 2.02.01 | --------------------- | ------ |
-| Kevin | [#1](../issues/1) US 1.01.01 <br> [#31](../issues/31) 2.04.01 | --------------------- | ------ |
-| Saurabh | [#4](../issues/4) US 3.01.01 | --------------------- | ------ |
+# Sprint Planning for February 24 - 28, 2025
+| Name | Requirement Goals | Complete/not complete and why | Worked on last week | Working on this week |
+| ---- | ---------- | --------------------- | ------------------- | -------------------- |
+| Deryk | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | Completed #65 <br> Did not complete | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) |
+| Jachelle | [#69](../issues/69) <br> [#70](../issues/70) <br> [#71](../issues/71) <br> [#72](../issues/72) | Completed #69 and #71 <br> Did not complete #70 and #72 because the UI for mood events has to be done first. | [#69](../issues/69) <br> [#70](../issues/70) <br> [#71](../issues/71) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) |
+| Nancy | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | --------------------- | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | |
+| Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | --------------------- | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | |
+| Kevin | [#67](../issues/67) <br> [#68](../issues/68) <br> [#83](../issues/83) <br> [#84](../issues/84) <br> [#118](../issues/118) | Completed #82, #84, and #118 <br> Did not complete| [#65](../issues/65) <br> [#67](../issues/67) <br> [#68](../issues/68) <br> [#83](../issues/83) <br> [#84](../issues/84) <br> [#118](../issues/118) | [#67](../issues/67) <br> [#68](../issues/68) |
+| Saurabh | [#38](../issues/38) <br> [#39](../issues/39) | --------------------- |
