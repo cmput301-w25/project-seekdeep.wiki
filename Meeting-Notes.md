@@ -170,12 +170,12 @@ Attendance: Everyone attended
       * Don't need to test getter/setters or non-logic code
       * Exempli gratia, unique username in database
         * Logic, helper methods
-          * UI validation
-          * UI tests need the correct path in the user story
-            * For all user stories, there exists a test which validates the user story works
-              * Ideally also have tests which do not validate
-              * Steal code from the lab
-                * Document code stolen
+    * UI validation
+    * UI tests need the correct path in the user story
+      * For all user stories, there exists a test which validates the user story works
+        * Ideally also have tests which do not validate
+        * Steal code from the lab for the validation
+          * Document code stolen
   * Ask about what is correct/incorrect
 * **DUE NEXT FRIDAY**
 * Sprint plan
