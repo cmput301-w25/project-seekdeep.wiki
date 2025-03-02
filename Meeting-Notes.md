@@ -179,3 +179,40 @@ Attendance: Everyone attended
   * Ask about what is correct/incorrect
 * **DUE NEXT FRIDAY**
 * Sprint plan
+
+# March 2, 2025
+Attendance: Everyone attended
+* Base UI
+  * Can't do a lot of user stories due to UI not being done
+  * Kevin is trying to import mockup to android studio
+    * Figma built-in features?
+    * Requisite of Premium?
+* Feedback from part 2
+  * Improved naming for issues
+  * Should put more thought into issues
+  * Deryk is doing project backlog
+  * User interface
+    * Update mentioned User stories in UI
+      * 1.03
+      * 5.01
+      * 6.01 (add user location to event)
+    * Look at simplifying the UI
+    * Nancy is in charge of UI
+      * Color it basically
+      * Background
+        * Consistent Colors for US 1.03
+        * Choose a color
+  * Object Oriented Analysis
+    * In CRC cards
+      * Allow editing of moods
+      * Allow mood filtering in history screen
+      * Add enum of emotional states the app should have
+    * Kevin is doing CRC cards
+  * Tool Use
+* Part 3
+  * UML Diagram needs assigning
+    * Share a draw.io
+  * Test cases
+    * Jachelle has volunteered to write some of the test cases
+* Priority
+  * UI for features
