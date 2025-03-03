@@ -179,6 +179,11 @@ Attendance: Everyone attended
   * Ask about what is correct/incorrect
 * **DUE NEXT FRIDAY**
 * Sprint plan
+* New divisions on user stories:
+  * Deryk is now on US 1.06.01 and US 2.03.01
+  * Nancy is now only on US 1.04.01 and 1.05.01
+  * Kevin is now on US 1.01.01 and 2.04.01
+  * Everyone else remains the same
 
 # March 2, 2025
 Attendance: Everyone attended
