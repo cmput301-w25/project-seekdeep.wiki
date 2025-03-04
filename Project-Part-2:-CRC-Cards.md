@@ -102,3 +102,17 @@
 |Allow user input for description of mood|MoodDB|
 |Write to MoodDB what the final result is|CreateMoodScreen|
 |Go to home screen once mood is created| HomeScreen|
+
+### EditMoodFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Allow user to edit their mood event|Mood|
+| |MoodDB|
+| |User|
+| |ViewHistoryScreen|
+
+### EmotionalState
+|Responsibilities|Collaborators|
+|-|-|
+|Represent emotional state of user through emoticons and colours|Mood|
+|Allow for colouring of mood events| |
