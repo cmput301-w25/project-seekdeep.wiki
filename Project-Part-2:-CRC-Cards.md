@@ -116,3 +116,11 @@
 |-|-|
 |Represent emotional state of user through emoticons and colours|Mood|
 |Allow for colouring of mood events| |
+
+### MoodArrayAdapter
+|Responsibilities|Collaborators|
+|-|-|
+|Bind Mood details to Mood layout TextViews|Mood|
+|Inflate layout for ListView item in feed/history|EmotionalState|
+|Change background colour based on emotional state|MoodDB|
+|Manages the data set of moods| |
