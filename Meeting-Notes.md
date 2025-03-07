@@ -221,3 +221,50 @@ Attendance: Everyone attended
     * Jachelle has volunteered to write some of the test cases
 * Priority
   * UI for features
+
+# March 6, 2025
+Attendance: Everyone attended
+* **Testing**
+  * Write some UI tests
+    * Focus less on UI tests and more on regular Junit tests
+    * Happy path test
+      * Does what the user is expected to do
+      * At least 1 per UI class
+        * Show errors if low on time
+        * Note task may not be trivial
+          * Get the criteria done
+  * Unit tests
+    * Focus for model classes
+  * Use the emulator
+    * Do similar tests without mocking
+  * Validate example in MovieProvider
+* UML Diagram
+  * Jachelle has started
+  * Missing connections
+  * Missing cardinalities
+    * msg seth about it (note on Sunday)
+  * Add all java classes
+  * Fragments must be connected to an activity
+* **Demo**
+  * Branch off main
+  * Monday's code will be the demo
+    * No bugfixes, etc
+    * Demonstrate all the features
+      * Won't doc twice
+* **Sprint plan notes**
+  * Sarah worked on adding image support and text to moods, also worked on the mood selection UI
+    * Note the firebase image support
+  * Sarah will continue to setup the image support and text addition to moods
+  * Saurabh? worked on the database system
+    * Note the stealing of code
+    * Man must merge
+  * Saurabh will continue work on the login next week
+  * Jachelle has been working on the emotional state selection
+  * Jachelle will continue to work on the emotional state selection
+  * Nancy has been working on the UI
+  * Nancy will work on viewing mood elements
+  * Deryk worked on cleaning up the user stories and sub-issues
+  * Deryk will work on data validation next week
+  * Kevin worked on creating the social situations in an enum
+  * Kevin will continue to work on creating a history fragment
+* We are behind 😄
