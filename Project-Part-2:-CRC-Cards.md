@@ -67,7 +67,7 @@
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to UserDB to store new following relationships| UserDB|
 
-### ViewHistoryScreen
+### MoodHistoryFragment
 |Responsibilities|Collaborators|
 |-|-|
 |Display previous Moods|User|
