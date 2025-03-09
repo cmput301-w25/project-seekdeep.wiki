@@ -117,6 +117,12 @@
 |Represent emotional state of user through emoticons and colours|Mood|
 |Allow for colouring of mood events| |
 
+### SocialSituation
+|Responsibilities|Collaborators|
+|-|-|
+|Represent current social situation the user is posting about|Mood|
+||User|
+
 ### MoodArrayAdapter
 |Responsibilities|Collaborators|
 |-|-|
