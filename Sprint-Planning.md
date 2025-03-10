@@ -11,7 +11,7 @@
 # March 2 - 8, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Deryk | [#78](../issues/78) <br> [#80](../issues/80)| [#65](../issues/65) <br>  | ------------------------------- | -------------------- |-|
+| Deryk | [#78](../issues/78) <br> [#80](../issues/80)| [#65](../issues/65) <br>  | [#78](../issues/78) and [#80](../issues/80) were completed | -------------------- |-|
 | Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) | Completed #70 <br> Did not complete #72 as the UI for mood events in listview were not done yet | [#72](../issues/72) |
 | Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Nancy |[#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) <br>| Completed all the assigned issues and the ones I previously gave away | -------------------- |
