@@ -16,4 +16,4 @@
 | Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Nancy | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Sarah | ----------------- | ------------------- | Created screen for selecting a mood (issue..) | -------------------- |
-| Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed the issue #39 with a working database, created storage. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | -------------------- |
+| Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | -------------------- |
