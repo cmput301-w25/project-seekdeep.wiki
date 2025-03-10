@@ -74,6 +74,7 @@
 |Display previous Moods|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to MoodDB to interact with moods| MoodDB|
+|Allow for mood filtering| |
 
 ### ViewLocationScreen
 |Responsibilities|Collaborators|
