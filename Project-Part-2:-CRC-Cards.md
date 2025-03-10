@@ -9,6 +9,7 @@
 |Stores a Posted Date|
 |Stores a list of followers|
 |Stores the user which owns this mood|
+|Stores a location of this mood|
 
 ### MoodDB
 |Responsibilities|Collaborators|
