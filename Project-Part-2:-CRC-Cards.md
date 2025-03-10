@@ -2,8 +2,8 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Stores Emotional States|User|
-|Stores a Reason|
-|Stores a Trigger|
+|Stores a Reason|EmotionalStates|
+|Stores a Trigger|SocialSituations|
 |Stores a Social Situation|
 |Stores an Image of less than 65536 bytes|
 |Stores a Posted Date|
@@ -14,7 +14,7 @@
 ### MoodDB
 |Responsibilities|Collaborators|
 |-|-|
-|Store moods in Firebase|Moods|
+|Store moods in Firebase|Mood|
 |Retrieve moods|
 |Add moods|
 |Remove moods|
@@ -23,8 +23,8 @@
 ### User
 |Responsibilities|Collaborators|
 |-|-|
-|Stores a unique username|LoginScreen
-|Stores a date created|UserDB
+|Stores a unique username|LoginScreen|
+|Stores a date created|UserDB|
 |Stores a list of followers|
 |Stores a list of followees|
 
@@ -112,13 +112,13 @@
 | |User|
 | |ViewHistoryScreen|
 
-### EmotionalState
+### EmotionalStates
 |Responsibilities|Collaborators|
 |-|-|
 |Represent emotional state of user through emoticons and colours|Mood|
 |Allow for colouring of mood events| |
 
-### SocialSituation
+### SocialSituations
 |Responsibilities|Collaborators|
 |-|-|
 |Represent current social situation the user is posting about|Mood|
@@ -128,6 +128,6 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Bind Mood details to Mood layout TextViews|Mood|
-|Inflate layout for ListView item in feed/history|EmotionalState|
+|Inflate layout for ListView item in feed/history|EmotionalStates|
 |Change background colour based on emotional state|MoodDB|
 |Manages the data set of moods| |
