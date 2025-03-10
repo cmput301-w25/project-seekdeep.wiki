@@ -14,6 +14,6 @@
 | Deryk | [#78](../issues/78) <br> [#80](../issues/80)| [#65](../issues/65) <br>  | ------------------------------- | -------------------- |-|
 | Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) | Completed #70 <br> Did not complete #72 as the UI for mood events in listview were not done yet | [#72](../issues/72) |
 | Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Nancy | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Nancy |[#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) <br>| Completed all the assigned issues and the ones I previously gave away | -------------------- |
 | Sarah | ----------------- | ------------------- | Created screen for selecting a mood (issue..) | -------------------- |
 | Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | -------------------- |
