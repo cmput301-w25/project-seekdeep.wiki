@@ -4,7 +4,7 @@
 |Stores Emotional States|User|
 |Stores a Reason|EmotionalStates|
 |Stores a Trigger|SocialSituations|
-|Stores a Social Situation|
+|Stores a Social Situation|MoodDB|
 |Stores an Image of less than 65536 bytes|
 |Stores a Posted Date|
 |Stores a list of followers|
@@ -40,28 +40,45 @@
 |Remove users|
 |Edit users|
 
-### LoginScreen
+### LogInFragment
 |Responsibilities|Collaborators|
 |-|-|
-|Pass username to database for validation/sign up|UserDB|
-|Pass password to database for validation/sign up|HomeScreen|
-|Go to HomeScreen after successful login|
+|Prompt user to input login details|UserDB|
+|Redirect new users to make a new account|SignUpFragment|
+|Ensure that all inputs are valid|HomeScreen|
+|Pass currently logged in user primary key to other fragments|
+|Return to HomeScreen after successful login|
 
-### HomeScreen
+### SignUpFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Prompt user to input credentials for their account|UserDB|
+|Redirect current users to log in page|LogInFragment|
+|Ensure that username doesn't already exist||
+|Ensure that password is at least 8 characters long||
+|Return to HomeScreen after successful account creation||
+
+
+### HomeScreen (MainActivity)
 |Responsibilities|Collaborators|
 |-|-|
 |Provide the viewer with a "feed" of moods from followers|UserDB|
-|Connect with buttons to other views| CreateMoodScreen|
-||ViewProfileScreen|
+|Display NavigationBar |ViewProfileScreen|
+|Provide a way to pass data with other fragments|CreateMoodEventFragment|
+|Allow navigation between the fragments|MoodHistoryFragment|
+||FeedFragment|
+||ViewLocationActivity|
+||ViewProfileFragment|
+||ViewFollowingFragment|
 
-### ViewProfileScreen
+### ViewProfileFragment
 |Responsibilities|Collaborators|
 |-|-|
 |Display profile information|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Attach new mood to user| User|
 
-### ViewFollowRequestsScreen
+### ViewFollowRequestsFragment
 |Responsibilities|Collaborators|
 |-|-|
 |Display Follow requests|User|
@@ -74,9 +91,11 @@
 |Display previous Moods|User|
 |Return to the home screen once completed or exited | HomeScreen|
 |Communicate to MoodDB to interact with moods| MoodDB|
-|Allow for mood filtering| |
+|Display (optionally) a sorted list of previously posted Moods by currently logged in user.||
+|Allow user to edit their previously posted moods||
+|Allow user to search for a specific mood that they have previously posted||
 
-### ViewLocationScreen
+### ViewLocationActivity
 |Responsibilities|Collaborators|
 |-|-|
 |View the locations of mood events overlaid on a map|MoodDB|
@@ -90,18 +109,18 @@
 |View mood information as a popup|MoodDB|
 |Return to the LocationScreen once completed or exited|ViewLocationScreen|
 
-### CreateMoodScreen
+### CreateMoodEventFragment
 |Responsibilities|Collaborators|
 |-|-|
 |Generate a new mood depending on user inputs|Mood|
-|Go to CreateMoodScreenSelectedFragment|CreateMoodScreenSelectedFragment|
+|Go to SelectMoodDialogFragment to allow user to select EmotionalStates|SelectMoodDialogFragment|
 |Return to the home screen once completed or exited | HomeScreen|
-|Attatch new mood to user| User|
+|Attach new mood to user| User|
 
-### CreateMoodScreenSelectedFragment
+### SelectMoodDialogFragment
 |Responsibilities|Collaborators|
 |-|-|
-|Allow user input for description of mood|MoodDB|
+|Allow user input for |MoodDB|
 |Write to MoodDB what the final result is|CreateMoodScreen|
 |Go to home screen once mood is created| HomeScreen|
 
@@ -109,7 +128,7 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Allow user to edit their mood event|Mood|
-| |MoodDB|
+|Ensure that no fields are invalid|MoodDB|
 | |User|
 | |ViewHistoryScreen|
 
@@ -117,7 +136,8 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Represent emotional state of user through emoticons and colours|Mood|
-|Allow for colouring of mood events| |
+|Allow for colouring of mood events|User|
+|||
 
 ### SocialSituations
 |Responsibilities|Collaborators|
@@ -132,3 +152,10 @@
 |Inflate layout for ListView item in feed/history|EmotionalStates|
 |Change background colour based on emotional state|MoodDB|
 |Manages the data set of moods| |
+
+### MoodProvider
+|Responsibilities|Collaborators|
+|-|-|
+|Wait for updates in MoodDB|MoodDB|
+|Update changes made locally to MoodDB|Mood|
+|Update changes locally in app|
