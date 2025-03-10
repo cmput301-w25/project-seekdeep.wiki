@@ -1,9 +1,9 @@
 # UI Mockups with descriptions
 
-![image](https://github.com/user-attachments/assets/77e959ad-34fa-448b-baf5-484f9e406706)
-![image](https://github.com/user-attachments/assets/e138aa39-fe79-4101-b533-1b65c10e339b)
-![image](https://github.com/user-attachments/assets/5b744f12-de59-4290-a319-0b038b41dad7)
-![image](https://github.com/user-attachments/assets/5982bf7c-9680-47a6-80c0-6150dd08a77c)
+<img width="3399" alt="SeekDeep- Twitter (6)" src="https://github.com/user-attachments/assets/f50958b6-8259-42e9-9e84-30ab42141c70" />
+<img width="3209" alt="SeekDeep- Twitter (7)" src="https://github.com/user-attachments/assets/2aaf015a-43b6-483a-9774-c986f968b3f9" />
+<img width="2625" alt="SeekDeep- Twitter (8)" src="https://github.com/user-attachments/assets/1898cc53-0ba5-4c59-83b8-04b93fb159ac" />
+<img width="2127" alt="SeekDeep- Twitter (9)" src="https://github.com/user-attachments/assets/25d4a486-2680-4a98-bd84-8de8ab5fd21f" />
 
 
 # Story Board Use Case Flows
