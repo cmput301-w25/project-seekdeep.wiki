@@ -268,3 +268,33 @@ Attendance: Everyone attended
   * Kevin worked on creating the social situations in an enum
   * Kevin will continue to work on creating a history fragment
 * We are behind 😄
+
+# March 13, 2025
+Attendance: Everyone attended
+* Updated user stories
+  * Deadline March 31st for whole project
+* **Plan for next milestone**
+  * Sprint plan
+    * Update for last week
+    * Add more information
+    * User story 4 has priority, Jachelle wants to do it
+    * User story 5 should be done before 6
+      * Reuse filters
+    * Start on the map for api difficulties
+    * Jachelle is doing add delete edit testing
+    * Sarah updated new UI on Figma
+    * Update requirements on Github
+      * Deryk has assigned himself
+    * Update CRC cards for requirements
+      * Kevin can do it
+    * Update UML
+      * Deryk is doing the UML
+    * Followers by next thursday
+    * Maps
+      * Saurabh is working on 6
+    * Offline Sync
+      * Deryk is doing 7
+    * Sarah is on UI for filtering
+    * Kevin is doing comments and UI 😃
+    * Jachelle is on functions for filtering (employed)
+    * Nancy is allowed the week off
