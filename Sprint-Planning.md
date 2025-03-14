@@ -1,4 +1,4 @@
-# Sprint Planning for February 23 - March 1, 2025
+# Sprint Planning for February 20 - 27, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ---------- | --------------------- | ------------------- | -------------------- |
 | Deryk | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | [#65](../issues/65) <br> [#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) | Completed #65 <br> Did not complete #78, #80, and #115 due to multiple midterms and assignments |[#78](../issues/78) <br> [#80](../issues/80) <br> [#115](../issues/115) |
@@ -8,12 +8,32 @@
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | Started #85 and #86 but not complete, because was unsure how to implement them without the code for User Story 1. <br> Did not start #81 and #114 due to midterms. | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) |
 | Saurabh | [#38](../issues/38) <br> [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed #38 and worked on the XML for the log in and sign up pages|[#39](../issues/39) |
 
-# March 2 - 8, 2025
+# February 27 - March 6, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | [#78](../issues/78) <br> [#80](../issues/80)| [#65](../issues/65) <br>  | [#78](../issues/78) and [#80](../issues/80) were completed | [#78](../issues/78) <br> [#80](../issues/80) |-|
-| Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) <br> Worked on UML and changing UI mockups based on TA feedback | Completed [#70](../issues/70) and [#72](../issues/72)| [#72](../issues/72) |
+| Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) <br> Worked on UML and changing UI mockups based on TA feedback | Completed [#70](../issues/70) <br> Didn't complete [#72](../issues/72) because UI| [#72](../issues/72) |
 | Kevin | [#67](../issues/67) <br> [#68](../issues/68) | [#67](../issues/67) <br> [#68](../issues/68) <br> [#83](../issues/83) <br> [#84](../issues/84) <br> [#118](../issues/118) | [#67](../issues/67) [#68](../issues/68) were completed | [#67](../issues/67) <br> [#68](../issues/68) |
 | Nancy |[#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) <br>| Completed all the assigned issues and the ones I previously gave away | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | Created a screen for selecting a mood. Completed assigned user stories. Implemented the create mood feature. Could not write tests in time due to other courses. | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) |
 | Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | [#39](../issues/39) |
+
+# March 6 - 13, 2025
+| Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
+| ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Deryk | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Jachelle | ----------------- | [#72](../issues/72) | ------------------------------- | -------------------- |
+| Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Nancy | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Sarah | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Saurabh | ----------------- | ------------------- | ------------------------------- | -------------------- |
+
+# March 13 - 20, 2025
+| Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
+| ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Deryk | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Jachelle | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) |  | ------------------------------- | -------------------- |
+| Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Nancy | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Sarah | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Saurabh | ----------------- | ------------------- | ------------------------------- | -------------------- |
