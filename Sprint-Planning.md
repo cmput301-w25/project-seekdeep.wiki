@@ -32,7 +32,7 @@
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Jachelle | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) | [#72](../issues/72) | Completed #72 | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) |
+| Jachelle | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) | [#72](../issues/72) and UML | Completed #72 | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) |
 | Kevin | [#309](../issues/309) <br> [#310](../issues/310) | [#67](../issues/67) <br> [#68](../issues/68) | Completed | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | ----------------- | ------------------- | ------------------------------- | Nothing ? (Midterms) |
 | Sarah | [#92](../issues/92) <br> [#91](../issues/91) <br> [#93](../issues/93) <br><br> [#94](../issues/94)<br>[#95](../issues/95)<br>[#96](../issues/96)| ------------------- | ------------------------------- | -------------------- |
