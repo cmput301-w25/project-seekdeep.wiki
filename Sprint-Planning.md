@@ -12,7 +12,7 @@
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | [#78](../issues/78) <br> [#80](../issues/80)| [#65](../issues/65) <br>  | [#78](../issues/78) and [#80](../issues/80) were completed | [#78](../issues/78) <br> [#80](../issues/80) |-|
-| Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) <br> Worked on UML and changing UI mockups based on TA feedback | Completed [#70](../issues/70) <br> Didn't complete [#72](../issues/72) because UI| [#72](../issues/72) |
+| Jachelle | [#70](../issues/70) <br> [#72](../issues/72) | [#70](../issues/70) <br> [#72](../issues/72) | Completed [#70](../issues/70) <br> Didn't complete [#72](../issues/72) because UI| [#72](../issues/72) |
 | Kevin | [#67](../issues/67) <br> [#68](../issues/68) | [#67](../issues/67) <br> [#68](../issues/68) <br> [#83](../issues/83) <br> [#84](../issues/84) <br> [#118](../issues/118) | [#67](../issues/67) [#68](../issues/68) were completed | [#67](../issues/67) <br> [#68](../issues/68) |
 | Nancy |[#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) <br>| Completed all the assigned issues and the ones I previously gave away | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | Created a screen for selecting a mood. Completed assigned user stories. Implemented the create mood feature. Could not write tests in time due to other courses. | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) |
@@ -22,7 +22,7 @@
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Jachelle | [#72](../issues/72) | [#72](../issues/72) | Completed | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) |
+| Jachelle | [#72](../issues/72) | [#72](../issues/72) | Completed #72 and Worked on UML and changing UI mockups based on TA feedback | |
 | Kevin | [#68](../issues/68) | [#67](../issues/67)| Completed #67. Didn't complete 68 due to being busy with homework | [#68](../issues/68) |
 | Nancy | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | ------------------------------- | -------------------- |
@@ -32,7 +32,7 @@
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Jachelle | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) | | ------------------------------- |   |
+| Jachelle | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) | [#72](../issues/72) | Completed #72 | [#20](../issues/20) <br> [#25](../issues/25) <br> [#26](../issues/26) <br> [#27](../issues/27) |
 | Kevin | [#309](../issues/309) <br> [#310](../issues/310) | [#67](../issues/67) <br> [#68](../issues/68) | Completed | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | ----------------- | ------------------- | ------------------------------- | Nothing ? (Midterms) |
 | Sarah | [#92](../issues/92) <br> [#91](../issues/91) <br> [#93](../issues/93) <br><br> [#94](../issues/94)<br>[#95](../issues/95)<br>[#96](../issues/96)| ------------------- | ------------------------------- | -------------------- |
