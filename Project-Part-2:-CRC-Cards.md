@@ -40,6 +40,14 @@
 |Remove users|
 |Edit users|
 
+### CommentsDB
+|Responsibilities|Collaborators|
+|-|-|
+|Stores comment posted by user|User|
+|Stores reference to the mood that the comment was posted on|Mood|
+
+
+
 ### LogInFragment
 |Responsibilities|Collaborators|
 |-|-|
