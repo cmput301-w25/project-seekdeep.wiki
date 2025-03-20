@@ -21,7 +21,7 @@
 # March 6 - 13, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Deryk | [#78](../issues/78) <br> [#80](../issues/80) | [#78](../issues/78) <br> [#80](../issues/80) | Completed due to no fault of his own | -------------------- |
+| Deryk | [#78](../issues/78) <br> [#80](../issues/80) | [#78](../issues/78) <br> [#80](../issues/80) | Completed due to no fault of his own | [#36](.//issues/36) <br> [#37](../issues/37) |
 | Jachelle | [#72](../issues/72) | [#72](../issues/72) | Completed #72 | UML and changing UI mockups based on TA feedback |
 | Kevin | [#68](../issues/68) | [#67](../issues/67)| Completed #67. Didn't complete 68 due to being busy with homework | [#68](../issues/68) |
 | Nancy | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) |
