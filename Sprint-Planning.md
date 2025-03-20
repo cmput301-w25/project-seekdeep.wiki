@@ -26,7 +26,7 @@
 | Kevin | [#68](../issues/68) | [#67](../issues/67)| Completed #67. Didn't complete 68 due to being busy with homework | [#68](../issues/68) |
 | Nancy | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | ------------------------------- | -------------------- |
-| Saurabh | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Saurabh | ----------------- | [#39](../issues/39) | ------------------------------- | -------------------- |
 
 # March 13 - 20, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
