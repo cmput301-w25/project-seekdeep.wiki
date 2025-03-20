@@ -31,7 +31,7 @@
 # March 13 - 20, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Deryk | [#36](.//issues/36) <br> [#37](../issues/37) | UML/Code cleanup | Not completed as issues are very confusing to find documentation on | -------------------- |
+| Deryk | [#36](.//issues/36) <br> [#37](../issues/37) | UML/Code cleanup | Not completed as issues are very confusing to find documentation on | [#36](.//issues/36) <br> [#37](../issues/37) |
 | Jachelle | [#40](../issues/40) <br> [#41](../issues/41) <br> [#58](../issues/58) <br> [#319](../issues/319) <br> [#60](../issues/60) <br> [#61](../issues/61) <br> [#62](../issues/62) <br> [#63](../issues/63) <br> [#328](../issues/328) | [#72](../issues/72) and UML | Completed both | [#40](../issues/40) <br> [#41](../issues/41) <br> [#58](../issues/58) <br> [#319](../issues/319) <br> [#60](../issues/60) <br> [#61](../issues/61) <br> [#62](../issues/62) <br> [#63](../issues/63) <br> [#328](../issues/328) |
 | Kevin | [#309](../issues/309) <br> [#310](../issues/310) | [#67](../issues/67) <br> [#68](../issues/68) | Completed | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | - | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | Nothing ? (Midterms) |
