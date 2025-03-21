@@ -298,3 +298,46 @@ Attendance: Everyone attended
     * Kevin is doing comments and UI 😃
     * Jachelle is on functions for filtering (employed)
     * Nancy is allowed the week off
+
+# March 20, 2025
+Attendance: Everyone attended
+* Current progress
+  * Saurabh's part
+    * User story 6
+      * Has a map
+        * Using google maps api
+        * Reuse filters
+  * User story 5
+    * Missing tests
+    * Bug fixes
+    * Sort by newest first
+  * User story 7
+    * Needs better tests
+  * Jachelle needs to write her UI tests
+* **TODO**
+  * Someone should remove trigger
+    * Do the UI
+  * Update the UI Mockups
+  * US 01.07.01
+    * Can be set ATM
+    * Implementation
+  * US 03.02.01
+    * Search for other users
+    * Nancy can do this
+  * US 03.03.01
+    * View other user profiles
+    * Sarah can complete this
+  * US 05.01.01
+    * Profile-based following
+    * Sarah is working on atm
+  * US 05.02.01
+    * Adapt mood following to User profile
+    * Deryk will work on this
+  * US 05.02.02
+    * Deryk can work on this too
+  * US 05.03.01
+    * Sort and filter
+    * Jachelle is doing this
+  * US 06 WILL BE DONE AT THE END OF SATURDAY 😉
+    * Nancy will take over after after this is incomplete at the end of saturday
+  * Kevin will write tests 😃
