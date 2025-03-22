@@ -26,7 +26,7 @@
 | Kevin | [#68](../issues/68) | [#67](../issues/67)| Completed #67. Didn't complete 68 due to being busy with homework | [#68](../issues/68) |
 | Nancy | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | ------------------------------- | -------------------- |
-| Saurabh |[#39](../issues/39)| [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. |[#46](../issues/46) |
+| Saurabh |[#39](../issues/39)| [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. |[#46](../issues/46)|
 
 # March 13 - 20, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
@@ -36,7 +36,7 @@
 | Kevin | [#309](../issues/309) <br> [#310](../issues/310) | [#67](../issues/67) <br> [#68](../issues/68) | Completed | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | - | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | Nothing ? (Midterms) |
 | Sarah | [#94](../issues/94) <br> [#95](../issues/95) <br> [#96](../issues/96) <br><br> [#100](../issues/100)<br>[#101](../issues/101)| ------------------- | ------------------------------- | [#94](../issues/94) <br> [#95](../issues/95) <br> [#96](../issues/96) <br><br> [#100](../issues/100)<br>[#101](../issues/101) |
-| Saurabh | [#46](../issues/46) <br> [#42](../issues/42) <br> [#43](../issues/43)| [#46](../issues/46) | Worked on the User Story 6 and figuring out how to work around map. | [#42](../issues/42) <br> [#43](../issues/43) <br> [#44](../issues/44)  |
+| Saurabh | [#46](../issues/46) <br> [#42](../issues/42) <br> [#43](../issues/43)| [#46](../issues/46) | Worked on the User Story 6 and figuring out how to work around map. | [#42](../issues/42) <br> [#43](../issues/43) <br> [#44](../issues/44) <br> [#50](../issues/50) |
 
 # March 20 - 27, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed last week and why | Working on this week |
