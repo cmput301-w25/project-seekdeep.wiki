@@ -36,7 +36,7 @@
 | Kevin | [#309](../issues/309) <br> [#310](../issues/310) | [#67](../issues/67) <br> [#68](../issues/68) | Completed | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | - | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | Nothing ? (Midterms) |
 | Sarah | [#94](../issues/94) <br> [#95](../issues/95) <br> [#96](../issues/96) <br><br> [#100](../issues/100)<br>[#101](../issues/101)| ------------------- | ------------------------------- | [#94](../issues/94) <br> [#95](../issues/95) <br> [#96](../issues/96) <br><br> [#100](../issues/100)<br>[#101](../issues/101) |
-| Saurabh | [#46](../issues/46) <br> [#42](../issues/42) <br> [#43](../issues/43)| ------------------- | ------------------------------- | -------------------- |
+| Saurabh | [#46](../issues/46) <br> [#42](../issues/42) <br> [#43](../issues/43)| ------------------- | Worked on the User Story 6 and figuring out how to work around map. | -------------------- |
 
 # March 20 - 27, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed last week and why | Working on this week |
