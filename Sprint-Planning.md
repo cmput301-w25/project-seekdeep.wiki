@@ -16,7 +16,7 @@
 | Kevin | [#67](../issues/67) <br> [#68](../issues/68) | [#67](../issues/67) <br> [#68](../issues/68) <br> [#83](../issues/83) <br> [#84](../issues/84) <br> [#118](../issues/118) | [#67](../issues/67) [#68](../issues/68) were completed | [#67](../issues/67) <br> [#68](../issues/68) |
 | Nancy |[#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) <br>| Completed all the assigned issues and the ones I previously gave away | [#73](../issues/73) <br> [#74](../issues/74) <br> [#75](../issues/75) <br> [#76](../issues/76) <br> [#77](../issues/77) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#81](../issues/81) <br> [#114](../issues/114) | Created a screen for selecting a mood. Completed assigned user stories. Implemented the create mood feature. Could not write tests in time due to other courses. | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) |
-| Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | [#39](../issues/39) |
+| Saurabh | [#39](../issues/39) | [#38](../issues/38) <br> [#39](../issues/39) | Worked on the issue #39 | [#39](../issues/39) |
 
 # March 6 - 13, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
@@ -26,7 +26,7 @@
 | Kevin | [#68](../issues/68) | [#67](../issues/67)| Completed #67. Didn't complete 68 due to being busy with homework | [#68](../issues/68) |
 | Nancy | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) | Completed | [#76](../issues/76) <br> [#77](../issues/77) <br> [#78](../issues/78) <br> [#80](../issues/80) |
 | Sarah | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | [#85](../issues/85) <br> [#86](../issues/87) <br> [#87](../issues/87) | ------------------------------- | -------------------- |
-| Saurabh | ----------------- | [#39](../issues/39) | ------------------------------- | -------------------- |
+| Saurabh | ----------------- | [#39](../issues/39) | Completed the issue #39 with a working database, created storage and some more UI changes to handle password hiding. Implemented some tests for MainActivity. Couldn't complete all the tests for LogIn and SignUp fragments due to midterms. | -------------------- |
 
 # March 13 - 20, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed and why | Working on this week |
