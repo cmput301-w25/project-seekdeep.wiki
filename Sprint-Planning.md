@@ -47,3 +47,13 @@
 | Nancy | [#331](../issues/331) | ------------------- | ------------------------------- | -------------------- |
 | Sarah | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53)| [#42](../issues/42) <br> [#43](../issues/43) <br> [#44](../issues/44) <br> [#50](../issues/50) | ------------------------------- | -------------------- |
+
+# March 27 - 31, 2025: The Final Stretch
+| Name | Worked on last week | Completed/not completed last week and why | Working on this week |
+| ---- | ------------------- | ------------------------------- | -------------------- |
+| Deryk | ------------------- | ------------------------------- | -------------------- |
+| Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | -------------------- |
+| Kevin | ------------------- | ------------------------------- | -------------------- |
+| Nancy | ------------------- | ------------------------------- | -------------------- |
+| Sarah | ------------------- | ------------------------------- | -------------------- |
+| Saurabh | ------------------- | ------------------------------- | -------------------- |
