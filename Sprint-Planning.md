@@ -44,7 +44,7 @@
 | Deryk |  [#94](.//issues/94) <br> [#95](.//issues/95) <br> [#96](.//issues/96) <br> | [#36](.//issues/36) <br> [#37](../issues/37) | [#36] and [#37] have a local commit but test cases are being worked on | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> [#97](../issues/97) | [#40](../issues/40) <br> [#41](../issues/41) <br> [#58](../issues/58) <br> [#319](../issues/319) <br> [#60](../issues/60) <br> [#61](../issues/61) <br> [#62](../issues/62) <br> [#63](../issues/63) <br> [#328](../issues/328) | Completed #40, #41, #58, #319, #60, #61, #328 <br> Did not complete #62 and #63 because I overestimated myself and because I had a hard time implementing the FilterMoodDialogFragment | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) |
 | Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Nancy | [#331](../issues/331) | ------------------- | ------------------------------- | -------------------- |
+| Nancy | [#331](../issues/331) | ------------------- | Completed [#331](../issues/331)  | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) |
 | Sarah | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53)| [#42](../issues/42) <br> [#43](../issues/43) <br> [#44](../issues/44) <br> [#50](../issues/50) | Completed #42, #43 and #44. | [#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |
 
@@ -54,6 +54,6 @@
 | Deryk | ------------------- | ------------------------------- | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | -------------------- |
 | Kevin | ------------------- | ------------------------------- | -------------------- |
-| Nancy | ------------------- | ------------------------------- | -------------------- |
+| Nancy | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) | Finished #331, reworking #12 and #16 and more |[#12](../issues/12) <br> [#16](../issues/16)|
 | Sarah | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |Completed #45 and #48 as of now  | -------------------- |
