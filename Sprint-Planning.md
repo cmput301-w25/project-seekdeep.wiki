@@ -41,7 +41,7 @@
 # March 20 - 27, 2025
 | Name | Requirement Goals | Worked on last week | Completed/not completed last week and why | Working on this week |
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
-| Deryk | ----------------- | [#36](.//issues/36) <br> [#37](../issues/37) | [#36] and [#37] have a local commit but test cases are being worked on | -------------------- |
+| Deryk |  [#94](.//issues/94) <br> [#95](.//issues/95) <br> [#96](.//issues/96) <br> | [#36](.//issues/36) <br> [#37](../issues/37) | [#36] and [#37] have a local commit but test cases are being worked on | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> [#97](../issues/97) | [#40](../issues/40) <br> [#41](../issues/41) <br> [#58](../issues/58) <br> [#319](../issues/319) <br> [#60](../issues/60) <br> [#61](../issues/61) <br> [#62](../issues/62) <br> [#63](../issues/63) <br> [#328](../issues/328) | Completed #40, #41, #58, #319, #60, #61, #328 <br> Did not complete #62 and #63 because I overestimated myself and because I had a hard time implementing the FilterMoodDialogFragment | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) |
 | Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Nancy | [#331](../issues/331) | ------------------- | ------------------------------- | -------------------- |
