@@ -341,3 +341,24 @@ Attendance: Everyone attended
   * US 06 WILL BE DONE AT THE END OF SATURDAY 😉
     * Nancy will take over after after this is incomplete at the end of saturday
   * Kevin will write tests 😃
+
+# March 27, 2025 Our final meeting
+Attendance: Everyone attended
+* Henry's requirements
+  * 1 minute setup
+  * 6 minutes for demo
+  * 15 minutes for questions 
+  * 1 minute for takedown
+  * Get into room early to test app?
+  * Business pitch
+    * Company name->Founders etc etc
+      * Everyone should have their parts
+    * Add mood with geolocation
+    * Slides will be fine
+  * Mock data
+    * Reasonable data
+      * We got users so its fine
+  * Due monday 😄
+  * Take a glance at the feedback and address it
+* Wow factor
+  * Calendar idea
