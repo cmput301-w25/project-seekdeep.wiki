@@ -222,4 +222,28 @@
 |Displays the filtering menu|FeedFragment|
 ||MoodHistoryFragment|
 ||OtherUsersProfileFragment|
+||EmotionalStates|
+ 
+### ImageProvider
+|Responsibilities|Collaborators|
+|-|-|
+|In charge of uploading images to the DB|UserDB|
+||MoodDB|
+
+### NotificationHandler
+|Responsibilities|Collaborators|
+|-|-|
+|Handles notifications in the Main Activity|UserProfile|
+|Listens for new follow requests|followings_and_requests (db)|
+|Listens for accepted requests||
+|Updates the DB accordingly||
+
+### UserLocation
+|Responsibilities|Collaborators|
+|-|-|
+|Represents a user's location associated with a mood|EmotionalStates|
+||UserDB|
+||MoodDB|
+
+
 
