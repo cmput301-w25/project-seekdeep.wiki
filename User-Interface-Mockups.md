@@ -1,9 +1,6 @@
 # UI Mockups with descriptions
 
-<img width="3399" alt="SeekDeep- Twitter (6)" src="https://github.com/user-attachments/assets/f50958b6-8259-42e9-9e84-30ab42141c70" />
-<img width="3209" alt="SeekDeep- Twitter (7)" src="https://github.com/user-attachments/assets/2aaf015a-43b6-483a-9774-c986f968b3f9" />
-<img width="2625" alt="SeekDeep- Twitter (8)" src="https://github.com/user-attachments/assets/1898cc53-0ba5-4c59-83b8-04b93fb159ac" />
-<img width="2127" alt="SeekDeep- Twitter (9)" src="https://github.com/user-attachments/assets/25d4a486-2680-4a98-bd84-8de8ab5fd21f" />
+![image](https://github.com/user-attachments/assets/a47b9f2d-96ae-48ea-ae87-0d14d7c2d0f8)
 
 
 # Story Board Use Case Flows
