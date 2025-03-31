@@ -216,6 +216,10 @@
 |Sends follow requests to user|UserProfile|
 |Displays moods of the user|UserProvider|
 
-### UserArrayAdapter
+### FilterMenuDialogFragment
 |Responsibilities|Collaborators|
 |-|-|
+|Displays the filtering menu|FeedFragment|
+||MoodHistoryFragment|
+||OtherUsersProfileFragment|
+
