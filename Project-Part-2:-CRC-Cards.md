@@ -46,6 +46,21 @@
 |Stores comment posted by user|User|
 |Stores reference to the mood that the comment was posted on|Mood|
 
+### Comment
+|Responsibilities|Collaborators|
+|-|-|
+|Keeps track of the username of the commenter|CommentsDB|
+|Keeps track of the mood it belongs to|Mood|
+|Keeps track of the actual comment string|CommentAdapter|
+|Keeps track of the date posted||
+
+### CommentAdapter
+|Responsibilities|Collaborators|
+|-|-|
+|Bind comments details to comments layout TextView|Comment|
+|Inflate layout for ListView item in feed/history||
+|Change background colour based on emotional state|MoodDB|
+|Manages the data set of moods| |
 
 
 ### LogInFragment
