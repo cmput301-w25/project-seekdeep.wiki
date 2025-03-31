@@ -245,5 +245,21 @@
 ||UserDB|
 ||MoodDB|
 
+### UserProfile
+|Responsibilities|Collaborators|
+|-|-|
+|Represents a user|UserDB|
+|Holds the username||
+|Holds the password||
+|Holds the list of followers||
+
+### UserProvider
+|Responsibilities|Collaborators|
+|-|-|
+|Handles the following's list of the logged-in user through firestore|UserProfile|
+|Handles unfollowing event|followings_and_requests (db)|
+|Updates DB accordingly||
+|Handles denied follow requests||
+|Handles accepting a follow request||
 
 
