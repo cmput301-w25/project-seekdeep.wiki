@@ -208,6 +208,14 @@
 |Inflate layout for ListView item in ManageFollowRequestsFragment|ManageFollowRequestsFragment|
 ||UserProvider|
 
+### OtherUsersProfileFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Displays other user profiles to current user|MoodDB|
+|Manages activities that can be done on a profile|followings_and_requests|
+|Sends follow requests to user|UserProfile|
+|Displays moods of the user|UserProvider|
 
-
-
+### UserArrayAdapter
+|Responsibilities|Collaborators|
+|-|-|
