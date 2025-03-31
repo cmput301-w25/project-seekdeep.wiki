@@ -53,7 +53,7 @@
 | ---- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ------------------- | ------------------------------- | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | [#97](../issues/97) <br> [#99](../issues/99) <br> [#100](../issues/100) <br> [#101](../issues/101) <br> [#101](../issues/102) <br> [#103](../issues/101) <br> Which are now all completed |
-| Kevin | [#321](../issues/321) | Completed [#309](../issues/309) [#310](../issues/310) | [#321](../issues/321) and CRC cards |
+| Kevin | [#309](../issues/309) <br> [#310](../issues/310) | Completed [#309](../issues/309) [#310](../issues/310) | [#321](../issues/321) and CRC cards |
 | Nancy | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) | Finished #331, reworking #12 and #16 and more |[#12](../issues/12) <br> [#16](../issues/16)|
 | Sarah | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |Completed #45, #47, #48 last week. Had to wait for the following filter implementation to start working on next parts. | [#52](../issues/52) <br> [#53](../issues/53) <br> [#54](../issues/54) <br> [#55](../issues/55) <br> [#56](../issues/56) <br> [#57](../issues/57)|
