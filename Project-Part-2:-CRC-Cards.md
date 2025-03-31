@@ -260,6 +260,42 @@
 |Handles unfollowing event|followings_and_requests (db)|
 |Updates DB accordingly||
 |Handles denied follow requests||
-|Handles accepting a follow request||
+|Handles accepting a follow||
+
+### DeleteMoodFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Handles the deletion of a mood|MoodDB|
+||MoodHistoryFragment|
+
+### MoodFiltering
+|Responsibilities|Collaborators|
+|-|-|
+|Handles sorting of Moods|Mood|
+|Applies filters|EmotionalStates|
+|Remove filters|SocialSituations|
+|Allows searching through keywords||
+
+### UserMoodArrayAdapter
+|Responsibilities|Collaborators|
+|-|-|
+|Bind other user's Mood objects to Mood layout TextViews|ImageProvider|
+|Inflate layout for ListView item in OtherUsersMoodFragment|OtherUsersMoodFragment|
+||UserProfile|
 
 
+### ViewMoodDetailsFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Displays comments and original Mood event of a Mood event|MoodDB|
+|Handles adding comments|UserDB|
+|Changes toolbar colour based on Mood event|Mood|
+|Displays original poster's username|UserProfile|
+
+### FeedFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Displays all public moods to user|UserDB|
+||MoodDB|
+||MoodArrayAdapter|
+|||
