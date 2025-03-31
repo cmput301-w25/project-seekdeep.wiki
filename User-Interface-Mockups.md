@@ -5,9 +5,6 @@
 
 # Story Board Use Case Flows
 
+<img width="450" alt="Screenshot 2025-03-31 at 5 54 17 PM" src="https://github.com/user-attachments/assets/f36863a0-8f45-4cd3-bf46-0fe7b466c5e0" />
+<img width="653" alt="Screenshot 2025-03-31 at 5 55 05 PM" src="https://github.com/user-attachments/assets/d9f0cf93-758c-4d5d-bb15-4864b3d4b8fa" />
 
-<img width="1392" alt="SeekDeep- Twitter (2)" src="https://github.com/user-attachments/assets/49f25629-85fd-46a7-890a-604c24ce27a4" />
-<img width="3472" alt="SeekDeep- Twitter (1)" src="https://github.com/user-attachments/assets/123cf346-9eb0-4235-8aea-c76645b02d75" />
-<img width="2309" alt="SeekDeep- Twitter (3)" src="https://github.com/user-attachments/assets/23395a1d-2c13-4702-88d3-66cacaac03e8" />
-<img width="3184" alt="SeekDeep- Twitter (4)" src="https://github.com/user-attachments/assets/731dc8a8-90f4-4971-
-<img width="2842" alt="SeekDeep- Twitter (5)" src="https://github.com/user-attachments/assets/13a16b7d-e128-4eca-b817-8f57f038fb36" />
