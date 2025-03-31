@@ -43,7 +43,7 @@
 | ---- | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Deryk |  [#94](.//issues/94) <br> [#95](.//issues/95) <br> [#96](.//issues/96) <br> | [#36](.//issues/36) <br> [#37](../issues/37) | [#36] and [#37] have a local commit but test cases are being worked on | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> [#97](../issues/97) | [#40](../issues/40) <br> [#41](../issues/41) <br> [#58](../issues/58) <br> [#319](../issues/319) <br> [#60](../issues/60) <br> [#61](../issues/61) <br> [#62](../issues/62) <br> [#63](../issues/63) <br> [#328](../issues/328) | Completed #40, #41, #58, #319, #60, #61, #328 <br> Did not complete #62 and #63 because I overestimated myself and because I had a hard time implementing the FilterMoodDialogFragment | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) |
-| Kevin | ----------------- | ------------------- | ------------------------------- | -------------------- |
+| Kevin | [#309](../issues/309) <br> [#310](../issues/310) <br> [#321](../issues/321) | [#309](../issues/309) <br> [#310](../issues/310) | Finished implementing the UI and logic, need to add tests. | [#309](../issues/309) <br> [#310](../issues/310) |
 | Nancy | [#331](../issues/331) | ------------------- | Completed [#331](../issues/331)  | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) |
 | Sarah | ----------------- | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53)| [#42](../issues/42) <br> [#43](../issues/43) <br> [#44](../issues/44) <br> [#50](../issues/50) | Completed #42, #43 and #44. | [#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |
@@ -53,7 +53,7 @@
 | ---- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ------------------- | ------------------------------- | -------------------- |
 | Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | [#97](../issues/97) <br> [#99](../issues/99) <br> [#100](../issues/100) <br> [#101](../issues/101) <br> [#101](../issues/102) <br> [#103](../issues/101) <br> Which are now all completed |
-| Kevin | ------------------- | ------------------------------- | -------------------- |
+| Kevin | [#321](../issues/321) | Completed [#309](../issues/309) [#310](../issues/310) | [#321](../issues/321) and CRC cards |
 | Nancy | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) | Finished #331, reworking #12 and #16 and more |[#12](../issues/12) <br> [#16](../issues/16)|
 | Sarah | ------------------- | ------------------------------- | -------------------- |
 | Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |Completed #45, #47, #48 last week. Had to wait for the following filter implementation to start working on next parts. | [#52](../issues/52) <br> [#53](../issues/53) <br> [#54](../issues/54) <br> [#55](../issues/55) <br> [#56](../issues/56) <br> [#57](../issues/57)|
