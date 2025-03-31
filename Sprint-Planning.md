@@ -56,4 +56,4 @@
 | Kevin | ------------------- | ------------------------------- | -------------------- |
 | Nancy | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) | Finished #331, reworking #12 and #16 and more |[#12](../issues/12) <br> [#16](../issues/16)|
 | Sarah | ------------------- | ------------------------------- | -------------------- |
-| Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |Completed #45 and #48 as of now  | -------------------- |
+| Saurabh |[#45](../issues/45) <br> [#47](../issues/47) <br> [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53) |Completed #45, #47, #48, #52 and #53 as of now  | [#48](../issues/48) <br> [#52](../issues/52) <br> [#53](../issues/53)|
