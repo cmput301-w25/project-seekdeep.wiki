@@ -283,7 +283,6 @@
 |Inflate layout for ListView item in OtherUsersMoodFragment|OtherUsersMoodFragment|
 ||UserProfile|
 
-
 ### ViewMoodDetailsFragment
 |Responsibilities|Collaborators|
 |-|-|
@@ -296,6 +295,18 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Displays all public moods to user|UserDB|
-||MoodDB|
-||MoodArrayAdapter|
-|||
+|Handles clicking on a user to display profile|MoodDB|
+|Handles clicking on a mood to display Mood event and comments|MoodArrayAdapter|
+||UserProfile|
+||OtherUserProfileFragment|
+||ViewMoodDetailsFragment|
+
+### MapsFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Displays Mood Events based on their location|MoodDB|
+|Allow filtering of Moods|UserDB|
+|Display user mood and locations|UserProfile|
+|Ask user to share location|UserLocation|
+|Shows moods within a 5 km radius|Mood|
+||MoodFiltering|
