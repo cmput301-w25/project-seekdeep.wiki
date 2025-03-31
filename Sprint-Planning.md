@@ -52,7 +52,7 @@
 | Name | Worked on last week | Completed/not completed last week and why | Working on this week |
 | ---- | ------------------- | ------------------------------- | -------------------- |
 | Deryk | ------------------- | ------------------------------- | -------------------- |
-| Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | [#97](../issues/97) <br> [#99](../issues/99) <br> [#100](../issues/100) <br> [#101](../issues/101) <br> [#101](../issues/102) <br> [#103](../issues/101) <br> |
+| Jachelle | [#62](../issues/62) <br> [#63](../issues/63) <br> UI test for all my filters <br> [#97](../issues/97) | Completed #62 and #63, and all the UI tests. <br> Partially completed #97, the function and unit test are done for it, just need to integrate it into the following fragment and do the UI tests for it. | [#97](../issues/97) <br> [#99](../issues/99) <br> [#100](../issues/100) <br> [#101](../issues/101) <br> [#101](../issues/102) <br> [#103](../issues/101) <br> Which are now all completed |
 | Kevin | ------------------- | ------------------------------- | -------------------- |
 | Nancy | [#331](../issues/331) <br> [#12](../issues/12) <br> [#16](../issues/16) | Finished #331, reworking #12 and #16 and more |[#12](../issues/12) <br> [#16](../issues/16)|
 | Sarah | ------------------- | ------------------------------- | -------------------- |
