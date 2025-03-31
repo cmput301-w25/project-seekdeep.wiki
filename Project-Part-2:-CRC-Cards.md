@@ -58,9 +58,11 @@
 |Responsibilities|Collaborators|
 |-|-|
 |Bind comments details to comments layout TextView|Comment|
-|Inflate layout for ListView item in feed/history||
-|Change background colour based on emotional state|MoodDB|
-|Manages the data set of moods| |
+|Inflate layout for RecyclerView item in feed/history/userprofiles|FeedFragment|
+|Manages the data set of comments|MoodHistoryFragment|
+||OtherUsersProfileFragment|
+||comments (db)|
+||UserDB|
 
 
 ### LogInFragment
@@ -92,7 +94,7 @@
 ||FeedFragment|
 ||ViewLocationActivity|
 ||ViewProfileFragment|
-||ViewFollowingFragment|
+||FollowingFragment|
 
 ### ViewProfileFragment
 |Responsibilities|Collaborators|
@@ -101,7 +103,7 @@
 |Return to the home screen once completed or exited | HomeScreen|
 |Attach new mood to user| User|
 
-### ViewFollowRequestsFragment
+### ManageFollowRequestsFragment
 |Responsibilities|Collaborators|
 |-|-|
 |Display Follow requests|User|
@@ -182,3 +184,30 @@
 |Wait for updates in MoodDB|MoodDB|
 |Update changes made locally to MoodDB|Mood|
 |Update changes locally in app|
+
+### FollowingFragment
+|Responsibilities|Collaborators|
+|-|-|
+|Displays all the moods from users that the logged-in user is following.|
+||Mood|
+||MoodArrayAdapter|
+||UserProfile|
+
+### FollowRequest
+|Responsibilities|Collaborators|
+|-|-|
+|Represent a follow request relationship|FollowRequestArrayAdapter|
+|Contains the follower|followings_and_requests (db)|
+|Contains the folowee||
+|Contains the status of the follow request||
+
+### FollowRequestArrayAdapter
+|Responsibilities|Collaborators|
+|-|-|
+|Bind FollowRequest objects to FollowRequest layout TextViews|FollowRequest|
+|Inflate layout for ListView item in ManageFollowRequestsFragment|ManageFollowRequestsFragment|
+||UserProvider|
+
+
+
+
