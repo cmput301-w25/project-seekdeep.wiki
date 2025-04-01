@@ -4,7 +4,7 @@
 
 
 # Story Board Use Case Flows
-<img width="1023" alt="Screenshot 2025-03-31 at 5 56 35 PM" src="https://github.com/user-attachments/assets/5acc56f2-ecc7-412f-9239-db206a054619" />
+<img width="598" alt="Screenshot 2025-03-31 at 6 01 31 PM" src="https://github.com/user-attachments/assets/c46d455c-d242-44d4-abe8-2bd3e74b89b0" />
 
 <img width="888" alt="Screenshot 2025-03-31 at 5 57 27 PM" src="https://github.com/user-attachments/assets/40104474-2f61-42e4-838e-be392e771c36" />
 
