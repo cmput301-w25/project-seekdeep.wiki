@@ -15,7 +15,3 @@
 ![image](https://github.com/user-attachments/assets/f37c5edc-92db-4819-b0ab-6dfceb10f4ca)
 
 
-<img width="512" alt="Screenshot 2025-03-31 at 6 00 46 PM" src="https://github.com/user-attachments/assets/80853034-2769-4baa-be94-1c0d71ddd06c" />
-
-
-
